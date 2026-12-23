@@ -1,0 +1,369 @@
+@font-face {
+  font-family: vazir;
+  src: url('fonts/vazir/eot/Vazir-Bold-FD.eot');
+  src:
+       url('fonts/vazir/eot/Vazir-Bold-FD.eot#iefix') format('FontName-opentype'),
+       url('fonts/vazir/woff/Vazir-Bold-FD.woff') format('woff'),
+       url('fonts/vazir/woff2/Vazir-Bold-FD.woff2') format('woff2'),
+       url('fonts/vazir/ttf/Vazir-Bold-FD.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: vazir;
+  src: url('fonts/vazir/eot/Vazir-Medium-FD.eot');
+  src:
+       url('fonts/vazir/eot/Vazir-Medium-FD.eot#iefix') format('FontName-opentype'),
+       url('fonts/vazir/woff/Vazir-Medium-FD.woff') format('woff'),
+       url('fonts/vazir/woff2/Vazir-Medium-FD.woff2') format('woff2'),
+       url('fonts/vazir/ttf/Vazir-Medium-FD.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: vazir;
+  src: url('fonts/vazir/eot/Vazir-Light-FD.eot');
+  src:
+       url('fonts/vazir/eot/Vazir-Light-FD.eot#iefix') format('FontName-opentype'),
+       url('fonts/vazir/woff/Vazir-Light-FD.woff') format('woff'),
+       url('fonts/vazir/woff2/Vazir-Light-FD.woff2') format('woff2'),
+       url('fonts/vazir/ttf/Vazir-Light-FD.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: vazir;
+  src: url('fonts/vazir/eot/Vazir-Thin-FD.eot');
+  src:
+       url('fonts/vazir/eot/Vazir-Thin-FD.eot#iefix') format('FontName-opentype'),
+       url('fonts/vazir/woff/Vazir-Thin-FD.woff') format('woff'),
+       url('fonts/vazir/woff2/Vazir-Thin-FD.woff2') format('woff2'),
+       url('fonts/vazir/ttf/Vazir-Thin-FD.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: vazir;
+  src: url('fonts/vazir/eot/Vazir-FD.eot');
+  src:
+       url('fonts/vazir/eot/Vazir-FD.eot#iefix') format('FontName-opentype'),
+       url('fonts/vazir/woff/Vazir-FD.woff') format('woff'),
+       url('fonts/vazir/woff2/Vazir-FD.woff2') format('woff2'),
+       url('fonts/vazir/ttf/Vazir-FD.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: vazir;
+    font-size: 15px;
+}
+a{
+    color: black;
+    font-weight: 600;
+    font-size: 17px; 
+}
+.countiner{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+.menu-a{
+    display: flex;
+    gap: 25px;
+}
+.menu-a a{
+    position: relative;
+    transition: color 0.3s ease;
+}
+.menu-a a:hover{
+    color: rgb(22, 22, 252);
+}
+.menu-a a.now-page{
+    color: rgb(22, 22, 252);
+}
+.menu-a a::before{
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 100%;
+    background-color: rgb(22, 22, 252);
+    box-shadow: 0px 0px 10px 2px rgb(22, 22, 252);
+    top: 5px;
+    right: -10px;
+    transform: scale(0);
+    transition: 0.3s ease;
+}
+.menu-a a:hover::before{
+    transform: scale(1);
+}
+.menu-a a.now-page::before{
+    transform: scale(1);
+}
+
+
+.baner{
+    margin-top: 75px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    gap: 250px;
+    background-color: #efefef;
+    width: 100%;
+    height: 170px;
+    border-radius: 25px;
+}
+.baner-text{
+    padding-bottom: 40px;
+}
+.baner-title{
+    padding-bottom: 40px;
+    font-size: 35px;
+    font-weight: 900;
+}
+.baner-discription{
+    font-size: 20px;
+    font-weight: 900;
+}
+.baner-discription span{
+    color: rgb(160, 160, 160);
+    font-weight: 600;
+}
+
+
+.map{
+    margin-top: 60px;
+    position: relative;
+}
+.map iframe{
+    width: 100%;
+    height: 410px;
+    border-radius: 25px;
+    z-index: 1;
+}
+.map img{
+    position: absolute;
+    z-index: 2;
+    right: 395px;
+    top: 260px;
+}
+
+.card{
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 186px;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+.address{
+    width: 40%;
+    padding-right: 7%;
+}
+.address-title{
+    font-size: 18px;
+    font-weight: 900;
+    padding-bottom: 18px;
+}
+.address-discription{
+    color: rgb(160, 160, 160);
+    font-size: 15px;
+    line-height: 2;
+}
+.phone{
+    width: 30%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap-reverse;
+    flex-direction: column;
+    gap: 25px;
+}
+.phone-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 900;
+}
+.phone-number{
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+}
+.phone-number p{
+    color: rgb(160, 160, 160);
+}
+.social{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.social-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.social p{
+    font-size: 18px;
+    font-weight: 900;
+}
+
+
+.box-title{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 80px;
+}
+.box-title p{
+    font-size: 22px;
+    font-weight: 900;
+}
+.boxes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+}
+.box{
+    width: 248px;
+    height: 356px;
+    border-radius: 25px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+.men{
+    padding: 9%;
+}
+.box-hover{
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 203px;
+    height: 210px;
+    top: -100px;
+    background: rgba(8, 117, 223, 0.8);
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    color: white;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.8s ease;
+}
+.box:hover .box-hover{
+    opacity: 1;
+    visibility: visible;
+}
+.box-social{
+    display: flex;
+    gap: 35px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.box-hover p{
+    font-size: 18px;
+}
+.box-info{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-info h2{
+    font-size: 20px;
+    font-weight: 900;
+    padding: 10px 0 15px 0;
+}
+.box-info p{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+.content{
+    background: #ffffff;
+    background: linear-gradient(
+        180deg,
+        rgba(235, 242, 253, 1) 0%,
+        rgba(239, 244, 254, 1) 35%,
+        rgba(245, 248, 254, 1) 70%,
+        rgba(255, 255, 255, 1) 100%
+);
+    max-width: 1400px;
+    margin: 0 auto;
+    border-radius: 100px;
+}
+.footer-up{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+    margin-top: 200px;
+}
+.footer-up-r{
+    width: 25%;
+}
+.footer-up-r p{
+    color: rgb(127 126 126);
+    line-height: 1.5;
+    font-size: 15px;
+    font-weight: 700;
+    padding-top: 15px;
+}
+.footer-up-mid{
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    line-height: 1.7;
+    color: rgb(160, 160, 160);
+}
+.footer-up-mid address{
+    color: rgb(160, 160, 160);
+}
+.footer-up-l{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.footer-logo{
+    display: flex;
+    gap: 20px;
+}
+.footer-namad{
+    display: flex;
+    gap: 8px;
+}
+
+.footer-down{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
