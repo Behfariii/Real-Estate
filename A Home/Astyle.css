@@ -65,6 +65,20 @@ a{
     font-weight: 600;
     font-size: 17px; 
 }
+h2{
+    font-weight: 900;
+    font-size: 30px;
+    line-height: 1.5;
+    padding-bottom: 15px;
+}
+h3{
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 2.0;
+    color: rgb(160, 160, 160);
+    line-height: 1.5;
+    padding-bottom: 20px;
+}
 .countiner{
     max-width: 1100px;
     margin: 0 auto;
@@ -112,6 +126,70 @@ a{
 }
 
 
+.welcome{
+    margin-top: 75px;
+    background-color: #F8F9FD;
+    display: flex;
+    border-radius: 50px;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    width: auto;
+    height: 430px;
+}
+.wel-line{
+    position: absolute;
+    top: 0;
+}
+.wel-r{
+    width: 50%;
+    padding-right: 50px;
+    padding-top: 50px;
+}
+.wel-l{
+    position: absolute;
+    left: -24px;
+    top: -15px;
+}
+.wel-r button{
+    background: #4078ff;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: 900;
+    cursor: pointer;
+    font-family: vazir;
+}
+.wel-r h2{
+    padding-bottom: 15px;
+}
+.wel-r h3{
+    padding-bottom: 20px;
+}
+.option{
+    position: absolute;
+    bottom: 30px;
+    right: 40%;
+    display: flex;
+    gap: 5px;
+}
+.od{
+    height: 12px;
+    cursor: pointer;
+    border: none;
+    background-color: #C4C4C4;
+    border-radius: 4px;
+}
+.dd{
+    height: 12px;
+    width: 50px;
+    background-color: #4078ff;
+    cursor: pointer;
+    border: none;
+    border-radius: 7px;
+}
 
 
 
