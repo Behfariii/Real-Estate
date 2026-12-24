@@ -192,15 +192,363 @@ h3{
 }
 
 
+.some-pic{
+    margin-top: 50px;
+    display: flex;
+    gap: 40px;
+}
+.some-pic img{
+    border-radius: 30px;
+}
+.home-r{
+    width: 740px;
+}
+.home-l{
+    width: 330px;
+}
+
+
+.show{
+    display: flex;
+    margin-top: 75px;
+    margin-bottom: 150px;
+    gap: 100px;
+}
+.show-r{
+    width: 50%;
+}
+.show-r button{
+    background: #4078ff;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: 900;
+    cursor: pointer;
+    font-family: vazir;
+}
+.show-l {
+    width: 50%;
+    position: relative;
+    border-radius: 35px;
+    overflow: hidden;
+}
+.show-l video {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 35px;
+    display: block;
+    filter: blur(4px);
+    transition: 0.4s ease;
+}
+.show-l svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+.show-l:hover video {
+    filter: blur(0);
+    transform: scale(1.04);
+}
+.show-l:hover svg {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+
+.project-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 50px;
+}
+.project-dec{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.project-title a{
+    color: #4078ff;
+    font-size: 20px;
+    font-weight: 900;
+}
+.projects{
+    display: flex;
+    justify-content: space-between;
+}
+.project{
+    position: relative;
+    border-radius: 35px;
+    overflow: hidden;
+}
+.project video {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 35px;
+    display: block;
+    filter: blur(2px);
+    transition: 0.4s ease;
+}
+.project svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+.project:hover video {
+    filter: blur(0);
+    transform: scale(1.04);
+}
+.video-title{
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: 900;
+    z-index: 2;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+.project:hover .video-title{
+    opacity: 0;
+}
+.project:hover svg {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.15);
+}
+.optionn{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.odd{
+    height: 12px;
+    cursor: pointer;
+    border: none;
+    background-color: #C4C4C4;
+    border-radius: 4px;
+}
+.add{
+    height: 12px;
+    width: 50px;
+    background-color: #DF4F8C;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+
+.information {
+    margin-top: 75px;
+    margin-bottom: 75px;
+    width: 100%;
+    height: 222px;
+    position: relative;
+    overflow: hidden;
+}
+.information img {
+    width: 100%;
+    height: 222px;
+    object-fit: cover;
+}
+.information .info-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+.info-cotent{
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    font-family: vazir;
+}
+.info-item h6 {
+    font-size: 30px;
+    font-weight: 900;
+    margin: 0;
+}
+.info-item h5 {
+    font-size: 22px;
+    font-weight: 900;
+    margin: 0;
+}
+.information .countiner {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 100%;
+    z-index: 2;
+}
 
 
 
+.card{
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 186px;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+.address{
+    width: 40%;
+    padding-right: 7%;
+}
+.address-title{
+    font-size: 18px;
+    font-weight: 900;
+    padding-bottom: 18px;
+}
+.address-discription{
+    color: rgb(160, 160, 160);
+    font-size: 15px;
+    line-height: 2;
+}
+.phone{
+    width: 30%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap-reverse;
+    flex-direction: column;
+    gap: 25px;
+}
+.phone-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 900;
+}
+.phone-number{
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+}
+.phone-number p{
+    color: rgb(160, 160, 160);
+}
+.social{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.social-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.social p{
+    font-size: 18px;
+    font-weight: 900;
+}
 
-
-
-
-
-
+.box-title{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 80px;
+}
+.box-title p{
+    font-size: 22px;
+    font-weight: 900;
+}
+.boxes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+}
+.box{
+    width: 248px;
+    height: 356px;
+    border-radius: 25px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+.men{
+    padding: 9%;
+}
+.box-hover{
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 203px;
+    height: 210px;
+    top: -100px;
+    background: rgba(8, 117, 223, 0.8);
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    color: white;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.8s ease;
+}
+.box:hover .box-hover{
+    opacity: 1;
+    visibility: visible;
+}
+.box-social{
+    display: flex;
+    gap: 35px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.box-hover p{
+    font-size: 18px;
+}
+.box-info{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-info h2{
+    font-size: 20px;
+    font-weight: 900;
+    padding: 10px 0 15px 0;
+}
+.box-info p{
+    font-size: 18px;
+    font-weight: 600;
+}
 
 
 
