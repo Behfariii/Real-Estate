@@ -551,6 +551,179 @@ h3{
 }
 
 
+.aryan{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+.aryan p{
+    font-weight: 900;
+    font-size: 20px;
+}
+.aryan hr{
+    border-width: 1px;
+    flex: 1;
+}
+.aryan-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 50px;
+}
+.dec-p{
+    font-size: 25px;
+    font-weight: 700;
+}
+.title-p{
+    color: #DF4F8C;
+    font-weight: 900;
+    font-size: 25px;
+    position: relative;
+}
+.title-p::before{
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    top: 5px;
+    right: -18px;
+    border-radius: 3px;
+    background-color: #DF4F8C;
+    position: absolute;
+}
+
+
+
+.aryan-boxes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3%;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    row-gap: 30px;
+    margin-bottom: 25px;
+}
+.aryan-box{
+    display: flex;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    flex-direction: column;
+    border-radius: 35px;
+    width: 31%;
+    padding: 15px 10px 25px 10px;
+    position: relative;
+    transition: 0.5s;
+}
+.aryan-box:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    transform: translateY(-3px);
+}
+.aryan-box-hover {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    top: 15px;
+    left: 30px;
+    right: 30px;
+    height: 48%;
+    transition: 0.4s ease;
+}
+.aryan-box:hover .aryan-box-hover {
+    opacity: 1;
+    visibility: visible;
+}
+.aryan-box-hover button {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    color: #407BFF;
+    border: none;
+    border-radius: 9px;
+    font-size: 20px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+.aryan-box-hover button:hover {
+    background: #407BFF;
+    color: #ffffff;
+}
+.aryan-box-info{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 10px 0;
+}
+.aryan-box-info h3{
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 20px;
+    color: unset;
+}
+.aryan-box-title{
+    display: flex;
+    padding-bottom: 15px;
+    flex-direction: column;
+}
+.title-1{
+    display: flex;
+    justify-content: space-between;
+}
+.title-2{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px 0;
+}
+.ostan,
+.qest,
+.zamin,
+.bana,
+.aryan-neshan{
+    display: flex;
+    gap: 7px;
+}
+.aryan-box-title p{
+    font-size: 15px;
+    font-weight: 700;
+}
+.aryan-discription p{
+    color: #747373;
+    font-size: 16px;
+    line-height: 1.4;
+}
+.price{
+    padding-top: 10px;
+}
+.price p{
+    color: #3665CF;
+    font-size: 20px;
+    font-weight: 900;
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.price hr{
+    border-width: 1px;
+    flex: 1;
+    color: #E5E5E54A;
+}
+
+
+
+
+
+
 
 
 
