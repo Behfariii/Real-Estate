@@ -95,6 +95,18 @@ h3{
     display: flex;
     gap: 25px;
 }
+.menu-mobile{
+    display: none;
+}
+.menu-mobile summary{
+    list-style: none;
+}
+.menu-mobile summary::-webkit-details-marker{
+    display: none;
+}
+.menu-mobile summary::marker{
+    content: "";
+}
 .menu-a a{
     position: relative;
     transition: color 0.3s ease;
@@ -497,16 +509,25 @@ h3{
     position: relative;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
+.box-photo{
+    position: relative;
+    width: 100%;
+}
 .men{
+    display: block;
+    width: 100%;
     padding: 9%;
+    box-sizing: border-box;
 }
 .box-hover{
     position: absolute;
-    inset: 0;
-    margin: auto;
-    width: 203px;
-    height: 210px;
-    top: -100px;
+    top: 9%;
+    left: 9%;
+    right: 9%;
+    bottom: 9%;
+    margin: 0;
+    width: auto;
+    height: auto;
     background: rgba(8, 117, 223, 0.8);
     border-radius: 22px;
     display: flex;
@@ -827,14 +848,14 @@ h3{
     box-sizing: border-box;
     margin-bottom: 100px;
 }
-.shomal > img:nth-child(1){
+.shomal-back1{
     position: absolute;
     width: 100%;
     height: 100%;
     inset: 0;
     z-index: -1;
 }
-.shomal > img:nth-child(2){
+.shomal-back2{
     position: absolute;
     width: 96%;
     height: 90%;
@@ -842,7 +863,7 @@ h3{
     left: 2%;
     z-index: -1;
 }
-.shomal > img:last-child{
+.shomal-home{
     width: 30%;
     object-fit: contain;
 }
@@ -925,6 +946,9 @@ h3{
     display: flex;
     gap: 8px;
 }
+.footer-mobile{
+    display: none;
+}
 
 .footer-down{
     display: flex;
@@ -934,4 +958,615 @@ h3{
     gap: 15px;
     padding-top: 70px;
     padding-bottom: 70px;
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+    .countiner{
+        max-width: 1024px;
+    }
+    .content{
+        max-width: 1200px;
+        border-radius: 70px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .content{
+        width: 100%;
+        padding-right: unset;
+        padding-left: unset;
+        border-radius: 50px;
+    }
+    .footer-up{
+        padding-top: 50px;
+        margin-top: 100px;
+    }
+    .footer-down{
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+}
+
+@media (max-width: 1040px) {
+    .countiner{
+        max-width: 768px;
+    }
+    .head{
+        gap: 20px;
+    }
+    .head .menu-a{
+        display: none;
+    }
+    .head div:last-of-type{
+        display: none;
+    }
+    .menu-mobile{
+        position: relative;
+        display: block;
+        margin-right: auto;
+    }
+    .menu-mobile summary{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 4px;
+        width: 25px;
+        height: 28px;
+        cursor: pointer;
+    }
+    .menu-mobile summary span{
+        display: block;
+        width: 18px;
+        height: 1.5px;
+        border-radius: 2px;
+        background: #333;
+    }
+    .menu-mobile nav{
+        position: absolute;
+        z-index: 8;
+        top: 34px;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        width: 145px;
+        padding: 15px;
+        border: 1px solid #e8e8e8;
+        border-radius: 8px;
+        background: #fff;
+        box-shadow: 0 5px 16px rgba(0, 0, 0, 0.1);
+    }
+    .menu-mobile nav a{
+        color: #333;
+        font-family: vazir;
+        font-size: 13px;
+    }
+    .menu-a{
+        gap: 12px;
+    }
+    .menu-a a{
+        font-size: 14px;
+    }
+    .welcome{
+        height: 370px;
+    }
+    .wel-r{
+        width: 55%;
+        padding: 30px 30px 50px 10px;
+        box-sizing: border-box;
+        position: relative;
+        z-index: 1;
+    }
+    .wel-r h2{
+        font-size: 25px;
+    }
+    .wel-r h3{
+        font-size: 13px;
+    }
+    .wel-l{
+        left: 0;
+        top: 50px;
+        width: 60%;
+    }
+    .wel-l img{
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    .wel-line{
+        display: none;
+    }
+    .some-pic{
+        gap: 20px;
+    }
+    .home-r{
+        width: 65%;
+    }
+    .home-l{
+        width: 35%;
+    }
+    .show{
+        gap: 35px;
+    }
+    .projects{
+        gap: 15px;
+    }
+    .project{
+        width: 33%;
+    }
+    .project video{
+        height: 200px;
+    }
+    .info-item{
+        gap: 8px;
+    }
+    .info-item h5{
+        font-size: 18px;
+    }
+    .info-item h6{
+        font-size: 25px;
+    }
+    .boxes{
+        gap: 20px;
+    }
+    .box{
+        width: 22%;
+    }
+    .men{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .aryan-boxes{
+        gap: 2%;
+    }
+    .aryan-box{
+        width: 48%;
+        box-sizing: border-box;
+    }
+    .customer-box{
+        padding: 18px;
+    }
+    .shomal{
+        padding: 30px;
+    }
+    .shomal-text h2,
+    .shomal-text .aa h2{
+        font-size: 20px;
+    }
+    .shomal-text p{
+        font-size: 13px;
+    }
+    .footer-up-r{
+        width: 28%;
+    }
+    .footer-up-mid{
+        width: 38%;
+    }
+}
+
+@media (max-width: 800px) {
+    .countiner{
+        max-width: 425px;
+    }
+    .head{
+        padding: 15px 10px;
+    }
+    .head .menu-a{
+        display: none;
+    }
+    .head > div:last-of-type{
+        display: none;
+    }
+    .menu-mobile{
+        position: relative;
+        display: block;
+        margin-right: auto;
+    }
+    .menu-mobile summary{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 4px;
+        width: 25px;
+        height: 28px;
+        cursor: pointer;
+        list-style: none;
+    }
+    .menu-mobile summary span{
+        display: block;
+        width: 18px;
+        height: 1.5px;
+        border-radius: 2px;
+        background: #333;
+    }
+    .menu-mobile nav{
+        position: absolute;
+        z-index: 8;
+        top: 34px;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        width: 145px;
+        padding: 15px;
+        border: 1px solid #e8e8e8;
+        border-radius: 8px;
+        background: #fff;
+        box-shadow: 0 5px 16px rgba(0, 0, 0, 0.1);
+    }
+    .menu-mobile nav a{
+        color: #333;
+        font-family: vazir;
+        font-size: 13px;
+    }
+    .welcome{
+        margin-top: 35px;
+        height: auto;
+        min-height: 310px;
+        flex-direction: column;
+        justify-content: center;
+        padding: 25px 20px 65px;
+        box-sizing: border-box;
+    }
+    .wel-r{
+        width: 100%;
+        padding: 0;
+        text-align: center;
+    }
+    .wel-r h2{
+        font-size: 23px;
+    }
+    .wel-r h3{
+        font-size: 13px;
+    }
+    .wel-l{
+        display: none;
+    }
+    .wel-line{
+        display: none;
+    }
+    .option{
+        right: 0;
+        left: 0;
+        bottom: 20px;
+        justify-content: center;
+    }
+    .some-pic{
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 30px;
+    }
+    .home-r,
+    .home-l{
+        width: 100%;
+        height: auto;
+    }
+    .show{
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 45px;
+        margin-bottom: 70px;
+    }
+    .show-r,
+    .show-l{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .show-r h2{
+        font-size: 24px;
+    }
+    .show-r h3{
+        font-size: 13px;
+    }
+    .project-title{
+        padding-bottom: 25px;
+    }
+    .project-title h2{
+        font-size: 22px;
+    }
+    .project-title a{
+        font-size: 15px;
+    }
+    .projects{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .project{
+        width: 100%;
+    }
+    .project video{
+        height: 220px;
+    }
+    .information{
+        height: auto;
+        min-height: 250px;
+    }
+    .information img{
+        height: 250px;
+    }
+    .info-cotent{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px 35px;
+        padding: 20px 10px;
+        box-sizing: border-box;
+    }
+    .info-item{
+        width: 40%;
+        justify-content: center;
+    }
+    .info-item h5{
+        font-size: 16px;
+    }
+    .info-item h6{
+        font-size: 22px;
+    }
+    .box-title{
+        margin-top: 55px;
+        margin-bottom: 35px;
+    }
+    .box-title p{
+        font-size: 20px;
+    }
+    .boxes{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .box{
+        width: 45%;
+        height: auto;
+        min-height: 320px;
+        box-sizing: border-box;
+    }
+    .aryan{
+        margin-top: 60px;
+        gap: 12px;
+    }
+    .aryan p{
+        font-size: 17px;
+    }
+    .aryan-title{
+        gap: 45px;
+        margin-bottom: 30px;
+    }
+    .aryan-boxes{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .aryan-box{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .title-1,
+    .title-2{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .aryan-box-title p{
+        font-size: 14px;
+    }
+    .title-2{
+        padding: 12px 0 0;
+    }
+    .customer{
+        gap: 12px;
+    }
+    .customer img{
+        max-width: 25%;
+    }
+    .customer-boxes{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .customer-box{
+        width: 100%;
+    }
+    .right{
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+    .right-dec,
+    .right .show-l{
+        width: 100%;
+    }
+    .shomal{
+        height: auto;
+        min-height: 300px;
+        flex-direction: column-reverse;
+        gap: 15px;
+        padding: 30px 25px;
+        margin-bottom: 60px;
+    }
+    .shomal-back1,
+    .shomal-back2{
+        object-fit: fill;
+    }
+    .shomal-home{
+        width: 45%;
+    }
+    .shomal-text{
+        width: 100%;
+        text-align: center;
+    }
+    .shomal-text h2,
+    .shomal-text .aa h2{
+        font-size: 18px;
+    }
+    .shomal-text p{
+        font-size: 12px;
+        line-height: 2;
+    }
+    .content{
+        border-radius: 40px;
+    }
+    .footer-mobile{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 40px;
+    }
+    .footer-up-m{
+        display: flex;
+        flex-direction: column;
+    }
+    .footer-up-r,
+    .footer-up-mid{
+        width: unset;
+    }
+    .footer-up-r p{
+        padding-top: unset;
+    }
+    .footer-up-mid{
+        display: flex;
+        padding-top: 15px;
+        gap: unset;
+    }
+    .footer-left-l{
+        display: flex;
+        flex-direction: row;
+        gap: 27px;
+        padding-top: 30px;
+        align-items: center;
+    }
+    .footer-namad{
+        gap: 85px;
+    }
+    .footer-up{
+        display: none;
+    }
+    .footer-down{
+        text-align: center;
+        padding: 35px 15px;
+    }
+}
+
+@media (max-width: 425px) {
+    .countiner{
+        max-width: 320px;
+    }
+    .welcome{
+        min-height: 280px;
+        padding: 20px 15px 55px;
+        border-radius: 30px;
+    }
+    .wel-r h2{
+        font-size: 20px;
+    }
+    .wel-r h3{
+        font-size: 12px;
+    }
+    .wel-r button,
+    .show-btn{
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+    .project-title h2{
+        font-size: 18px;
+    }
+    .project-title a{
+        font-size: 13px;
+    }
+    .project video,
+    .show-l video{
+        height: 190px;
+    }
+    .information{
+        min-height: 300px;
+    }
+    .information img{
+        height: 300px;
+    }
+    .info-cotent{
+        gap: 18px 5px;
+    }
+    .info-item{
+        width: 45%;
+        flex-direction: column;
+        gap: 3px;
+    }
+    .info-item h5{
+        font-size: 14px;
+    }
+    .info-item h6{
+        font-size: 20px;
+    }
+    .box{
+        width: 100%;
+        min-height: unset;
+        padding-bottom: 15px;
+    }
+    .men{
+        width: 100%;
+    }
+    .aryan{
+        margin-top: 45px;
+        margin-bottom: 30px;
+    }
+    .aryan p{
+        font-size: 15px;
+    }
+    .aryan-title{
+        gap: 35px;
+    }
+    .dec-p,
+    .title-p{
+        font-size: 21px;
+    }
+    .aryan-boxes{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .aryan-box{
+        width: 100%;
+    }
+    .aryan-box-info h3{
+        font-size: 18px;
+    }
+    .aryan-box-title p{
+        font-size: 13px;
+    }
+    .price p{
+        font-size: 17px;
+    }
+    .customer-box{
+        padding: 15px;
+    }
+    .customer-box video{
+        height: 190px;
+    }
+    .customer-box-title{
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 18px;
+        margin-bottom: 10px;
+    }
+    .ahmad{
+        font-size: 20px;
+    }
+    .bye-p{
+        font-size: 15px;
+    }
+    .shomal{
+        padding: 25px 15px;
+        min-height: 280px;
+    }
+    .shomal-home{
+        width: 55%;
+    }
+    .shomal-text h2,
+    .shomal-text .aa h2{
+        font-size: 16px;
+    }
+    .shomal-text p{
+        font-size: 11px;
+    }
+    .footer-up{
+        padding: 35px 15px 0;
+    }
+    .footer-down p{
+        font-size: 12px !important;
+    }
 }
